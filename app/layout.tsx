@@ -12,6 +12,11 @@ const bpgFont = localFont({
 export const metadata: Metadata = {
   title: "GoFood",
   description: "B2B Food Platform — Increase Restaurant Sales",
+  icons: {
+    icon: "/logo-fav.png",
+    shortcut: "/logo-fav.png",
+    apple: "/logo-fav.png",
+  },
 };
 
 export default async function RootLayout({
@@ -24,6 +29,11 @@ export default async function RootLayout({
 
   return (
     <html lang={lang} className={`${bpgFont.variable} scroll-smooth`}>
+      <head>
+        <link rel="icon" type="image/png" href="/logo-fav.png" />
+        <link rel="shortcut icon" type="image/png" href="/logo-fav.png" />
+        <link rel="apple-touch-icon" href="/logo-fav.png" />
+      </head>
       <body className="min-h-screen bg-white text-gray-900 antialiased">
         {children}
       </body>
